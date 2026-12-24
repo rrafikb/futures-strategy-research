@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+data/
+work/
+results/
+.env
+*.key
+.DS_Store
